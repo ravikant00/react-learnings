@@ -1,6 +1,11 @@
 import React from 'react'
 
 const App = () => {
+
+  const [userData, setUserData] = useState([]);
+
+  const [index, setIndex] = useState(1)
+
   return (
     <div className="bg-black overflow-auto h-screen p-4 text-white">
       <div className="flex h-[82%] flex-wrap gap-4 p-2"></div>
