@@ -21,7 +21,7 @@ export default function Navbar2() {
         }}
         className="font-medium bg-emerald-800 px-5 py-2 rounded m-2 cursor-pointer active:scale-95"
       >
-        Prev
+        Back
       </button>
 
       <button
